@@ -1,0 +1,137 @@
+
+:root {
+    
+    --cor-fundo-principal: #e2e4e8; 
+    --cor-cartao: #1e293b; 
+    --cor-texto-principal: #f8fafc; 
+    --cor-texto-secundario: #94a3b8; 
+    --cor-destaque: #3b82f6; 
+    
+    --fonte-principal: 'Arial', sans-serif;
+    
+    --sombra-leve: 0 4px 12px rgba(0, 0, 0, 0.2);
+    
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--cor-fundo-principal);
+    color: var(--cor-texto-principal);
+    font-family: var(--fonte-principal);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px; 
+    
+}
+
+
+.container {
+    background-color: var(--cor-cartao);
+    border-radius: 16px;
+    padding: 30px;
+    width: 100%;
+    max-width: 400px; 
+    box-shadow: var(--sombra-leve);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px; 
+}
+
+.box-large {
+    display: flex;
+    align-items: center;
+    background-color: var(--cor-fundo-principal);
+    border-radius: 8px;
+    padding: 8px;
+}
+
+#cidade {
+    flex-grow: 1; 
+    border: none;
+    background: none;
+    color: var(--cor-texto-principal);
+    font-size: 1em;
+    padding: 8px 12px;
+    outline: none; /
+}
+
+#cidade::placeholder {
+    color: var(--cor-texto-secundario);
+}
+
+#img-pesquisa {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    opacity: 0.8;
+    transition: opacity 0.2s;
+}
+
+#img-pesquisa:hover {
+    opacity: 1;
+}
+
+
+#nome-cidade {
+    font-size: 1.8em;
+    font-weight: 600;
+    color: var(--cor-destaque);
+    margin-top: 5px; 
+}
+
+
+#temperatura {
+    font-size: 3.5em; 
+    font-weight: 700;
+    color: var(--cor-texto-principal);
+    line-height: 1; 
+}
+
+
+#umidade {
+    font-size: 1.2em;
+    font-weight: 500;
+    color: var(--cor-texto-secundario);
+    
+}
+
+
+.box-small {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px; 
+    margin-top: 10px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(148, 163, 184, 0.2); 
+}
+
+#previsao {
+    font-size: 1.4em;
+    font-weight: 500;
+    color: var(--cor-texto-principal);
+}
+
+#img-icon {
+    width: 35px;
+    height: 35px;
+}
+
+
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+        gap: 15px;
+    }
+    #temperatura {
+        font-size: 3em;
+    }
+}
